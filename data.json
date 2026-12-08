@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "snapshot_id": "20261208_1200_hourly",
+  "snapshot_id": "20261208_1300_hourly",
   "date": "2026-12-08",
   "tag": "hourly",
-  "generated_at": "2026-12-08T12:01:06",
+  "generated_at": "2026-12-08T13:01:00",
   "base_currency": "TWD",
   "fx": {
     "usd_twd": 31.5,
@@ -119,7 +119,7 @@
       "available_twd": 0,
       "realized_today_twd": 0,
       "source": "Capital_API_GetFutureRightMoney",
-      "as_of": "2026-12-08T11:20:01",
+      "as_of": "2026-12-08T12:20:01",
       "warnings": [
         "群益期貨權益數尚未設定。請用 Telegram 指令 /capfut <金額> 更新，例：/capfut 500000。"
       ]
@@ -128,7 +128,7 @@
       "id": "kgi_futures",
       "display_name": "凱基期貨權益數",
       "currency": "TWD",
-      "as_of": "2026-12-08T11:59:49",
+      "as_of": "2026-12-08T12:59:49",
       "source": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\kgi_inventory_state.json",
       "status": "OK",
       "domestic_equity_twd": 262028,
@@ -151,11 +151,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 2320.0,
+            "m_price": 1990.0,
             "trd_price": 2140.0,
             "deal_price": 625.0,
-            "prtlos": 84750.0,
-            "pnl": 84750.0
+            "prtlos": 68250.0,
+            "pnl": 68250.0
           },
           {
             "symbol": "TXO41000X6",
@@ -167,11 +167,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 2370.0,
+            "m_price": 2410.0,
             "trd_price": 2490.0,
             "deal_price": 765.0,
-            "prtlos": 80250.0,
-            "pnl": 80250.0
+            "prtlos": 82250.0,
+            "pnl": 82250.0
           },
           {
             "symbol": "TX240200L6",
@@ -183,11 +183,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 52.0,
+            "m_price": 42.5,
             "trd_price": 157.0,
             "deal_price": 81.0,
-            "prtlos": -1450.0,
-            "pnl": -1450.0
+            "prtlos": -1925.0,
+            "pnl": -1925.0
           },
           {
             "symbol": "TX240400L6",
@@ -199,11 +199,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 33.0,
+            "m_price": 25.5,
             "trd_price": 115.0,
             "deal_price": 51.0,
-            "prtlos": -900.0,
-            "pnl": -900.0
+            "prtlos": -1275.0,
+            "pnl": -1275.0
           },
           {
             "symbol": "TXO40000X6",
@@ -215,11 +215,11 @@
             "qty": 2.0,
             "quantity": 2.0,
             "_signed_qty": 2.0,
-            "m_price": 1700.0,
+            "m_price": 1730.0,
             "trd_price": 1820.0,
             "deal_price": 500.0,
-            "prtlos": -120000.0,
-            "pnl": -120000.0
+            "prtlos": -123000.0,
+            "pnl": -123000.0
           },
           {
             "symbol": "TX240000L6",
@@ -231,11 +231,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 80.0,
+            "m_price": 73.0,
             "trd_price": 203.0,
             "deal_price": 117.0,
-            "prtlos": 1850.0,
-            "pnl": 1850.0
+            "prtlos": 2200.0,
+            "pnl": 2200.0
           },
           {
             "symbol": "TX240200L6",
@@ -247,11 +247,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 52.0,
+            "m_price": 42.5,
             "trd_price": 157.0,
             "deal_price": 76.0,
-            "prtlos": 1200.0,
-            "pnl": 1200.0
+            "prtlos": 1675.0,
+            "pnl": 1675.0
           }
         ],
         "overseas_futures": []
@@ -549,7 +549,7 @@
     }
   },
   "futures_strategy_summary": {
-    "as_of": "2026-12-08T12:01:06",
+    "as_of": "2026-12-08T13:01:01",
     "current_lots": 0,
     "current_side": "FLAT",
     "kgi_unrealized_pnl_twd": 0,
@@ -563,8 +563,8 @@
         "direction": "多",
         "lots": 2,
         "entry_price": 695.0,
-        "market_price": 2370.0,
-        "unrealized_pnl_twd": 165000
+        "market_price": 2410.0,
+        "unrealized_pnl_twd": 150500
       },
       {
         "name": "TX2",
@@ -573,8 +573,8 @@
         "direction": "多",
         "lots": 2,
         "entry_price": 66.0,
-        "market_price": 33.0,
-        "unrealized_pnl_twd": -2350
+        "market_price": 25.5,
+        "unrealized_pnl_twd": -3200
       },
       {
         "name": "TXO",
@@ -583,8 +583,8 @@
         "direction": "多",
         "lots": 2,
         "entry_price": 500.0,
-        "market_price": 1700.0,
-        "unrealized_pnl_twd": -120000
+        "market_price": 1730.0,
+        "unrealized_pnl_twd": -123000
       },
       {
         "name": "TX2",
@@ -593,8 +593,8 @@
         "direction": "多",
         "lots": 2,
         "entry_price": 96.5,
-        "market_price": 52.0,
-        "unrealized_pnl_twd": 3050
+        "market_price": 42.5,
+        "unrealized_pnl_twd": 3875
       }
     ],
     "latest_daily_pnl": {
@@ -622,7 +622,7 @@
   },
   "expense_summary": {
     "status": "OK",
-    "updated_at": "2026-12-08T12:01:06",
+    "updated_at": "2026-12-08T13:01:01",
     "record_count": 122,
     "records_file": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\memory\\expense_tracker\\expense_records.jsonl",
     "errors": [],
@@ -61912,7 +61912,44 @@
         "manual_cash": 0,
         "total_net_worth": 2421585
       }
+    },
+    {
+      "snapshot_id": "20261208_1300_hourly",
+      "date": "2026-12-08",
+      "tag": "hourly",
+      "generated_at": "2026-12-08T13:01:00",
+      "total_net_worth_twd": 2421585,
+      "capital_tw_equity_twd": 375100,
+      "capital_tw_market_value_twd": 375100,
+      "capital_futures_equity_twd": 0,
+      "kgi_futures_equity_twd": 262028,
+      "kgi_domestic_equity_twd": 262028,
+      "kgi_overseas_equity_twd": 0,
+      "manual_cash_twd": 0,
+      "us_portfolio_account_1_value_twd": 1512297,
+      "us_portfolio_account_1_stock_value_twd": 1512297,
+      "us_portfolio_account_1_cash_twd": 0,
+      "us_portfolio_account_2_value_twd": 272160,
+      "us_portfolios_cash_twd": 0,
+      "us_portfolios_market_value_twd": 1784457,
+      "expense_today_twd": 0,
+      "expense_week_twd": 0,
+      "expense_month_twd": 0,
+      "expense_alltime_twd": 93296,
+      "component_nav_twd": {
+        "capital_tw_securities": 375100,
+        "capital_futures": 0,
+        "kgi_futures_total": 262028,
+        "kgi_domestic_futures": 262028,
+        "kgi_overseas_futures": 0,
+        "us_portfolios_total": 1784457,
+        "us_portfolio_account_1": 1512297,
+        "us_portfolio_account_1_cash": 0,
+        "us_portfolio_account_2": 272160,
+        "manual_cash": 0,
+        "total_net_worth": 2421585
+      }
     }
   ],
-  "history_count": 1683
+  "history_count": 1684
 }
