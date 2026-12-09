@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "snapshot_id": "20261209_1300_hourly",
+  "snapshot_id": "20261209_1400_hourly",
   "date": "2026-12-09",
   "tag": "hourly",
-  "generated_at": "2026-12-09T13:01:10",
+  "generated_at": "2026-12-09T14:01:09",
   "base_currency": "TWD",
   "fx": {
     "usd_twd": 31.5,
@@ -70,10 +70,10 @@
       "id": "capital_tw_securities",
       "display_name": "群益證券資產",
       "currency": "TWD",
-      "as_of": "20261209 13:01:11",
+      "as_of": "20261209 14:01:11",
       "source": "User confirmed inventory override / official quote revaluation",
       "price_source": "TWSE/TPEx MIS + TPEx ESB OpenAPI official quote",
-      "price_source_time": "20261209 13:01:11",
+      "price_source_time": "20261209 14:01:11",
       "market_value_twd": 253000,
       "net_value_twd": 253000,
       "cost_twd": 452100,
@@ -100,12 +100,12 @@
           "maintenance_ratio_pct": null,
           "valuation_mode": "official_quote_revalued_from_broker_baseline",
           "price_source": "TPEx ESB OpenAPI official quote",
-          "price_as_of": "2026-12-08 16:30:05",
+          "price_as_of": "2026-12-09 14:00:06",
           "inventory_source": "UserConfirmedInventoryOverride",
           "raw": "capital_assets_manual_latest.json",
           "price_market": "ESB",
           "quote_type": "latest_trade",
-          "best_bid_twd": 22.2,
+          "best_bid_twd": 22.0,
           "best_ask_twd": 23.0,
           "baseline_price_twd": 23.0
         }
@@ -122,7 +122,7 @@
       "available_twd": 0,
       "realized_today_twd": 0,
       "source": "Capital_API_GetFutureRightMoney",
-      "as_of": "2026-12-09T12:20:02",
+      "as_of": "2026-12-09T13:20:01",
       "warnings": [
         "群益期貨權益數尚未設定。請用 Telegram 指令 /capfut <金額> 更新，例：/capfut 500000。"
       ]
@@ -131,7 +131,7 @@
       "id": "kgi_futures",
       "display_name": "凱基期貨權益數",
       "currency": "TWD",
-      "as_of": "2026-12-09T13:00:03",
+      "as_of": "2026-12-09T14:00:23",
       "source": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\kgi_inventory_state.json",
       "status": "OK",
       "domestic_equity_twd": 296801,
@@ -155,7 +155,7 @@
             "quantity": 1.0,
             "_signed_qty": 1.0,
             "m_price": 2110.0,
-            "trd_price": 1940.0,
+            "trd_price": 2110.0,
             "deal_price": 625.0,
             "prtlos": 74250.0,
             "pnl": 74250.0
@@ -170,11 +170,11 @@
             "qty": 1.0,
             "quantity": 1.0,
             "_signed_qty": 1.0,
-            "m_price": 1790.0,
-            "trd_price": 1600.0,
+            "m_price": 1860.0,
+            "trd_price": 1860.0,
             "deal_price": 500.0,
-            "prtlos": -64500.0,
-            "pnl": -64500.0
+            "prtlos": -68000.0,
+            "pnl": -68000.0
           }
         ],
         "overseas_futures": []
@@ -472,7 +472,7 @@
     }
   },
   "futures_strategy_summary": {
-    "as_of": "2026-12-09T13:01:12",
+    "as_of": "2026-12-09T14:01:11",
     "current_lots": 0,
     "current_side": "FLAT",
     "kgi_unrealized_pnl_twd": 0,
@@ -496,8 +496,8 @@
         "direction": "多",
         "lots": 1,
         "entry_price": 500.0,
-        "market_price": 1790.0,
-        "unrealized_pnl_twd": -64500
+        "market_price": 1860.0,
+        "unrealized_pnl_twd": -68000
       }
     ],
     "latest_daily_pnl": {
@@ -525,7 +525,7 @@
   },
   "expense_summary": {
     "status": "OK",
-    "updated_at": "2026-12-09T13:01:12",
+    "updated_at": "2026-12-09T14:01:11",
     "record_count": 122,
     "records_file": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\memory\\expense_tracker\\expense_records.jsonl",
     "errors": [],
@@ -62738,7 +62738,44 @@
         "manual_cash": 0,
         "total_net_worth": 2334258
       }
+    },
+    {
+      "snapshot_id": "20261209_1400_hourly",
+      "date": "2026-12-09",
+      "tag": "hourly",
+      "generated_at": "2026-12-09T14:01:09",
+      "total_net_worth_twd": 2334258,
+      "capital_tw_equity_twd": 253000,
+      "capital_tw_market_value_twd": 253000,
+      "capital_futures_equity_twd": 0,
+      "kgi_futures_equity_twd": 296801,
+      "kgi_domestic_equity_twd": 296801,
+      "kgi_overseas_equity_twd": 0,
+      "manual_cash_twd": 0,
+      "us_portfolio_account_1_value_twd": 1512297,
+      "us_portfolio_account_1_stock_value_twd": 1512297,
+      "us_portfolio_account_1_cash_twd": 0,
+      "us_portfolio_account_2_value_twd": 272160,
+      "us_portfolios_cash_twd": 0,
+      "us_portfolios_market_value_twd": 1784457,
+      "expense_today_twd": 0,
+      "expense_week_twd": 0,
+      "expense_month_twd": 0,
+      "expense_alltime_twd": 93296,
+      "component_nav_twd": {
+        "capital_tw_securities": 253000,
+        "capital_futures": 0,
+        "kgi_futures_total": 296801,
+        "kgi_domestic_futures": 296801,
+        "kgi_overseas_futures": 0,
+        "us_portfolios_total": 1784457,
+        "us_portfolio_account_1": 1512297,
+        "us_portfolio_account_1_cash": 0,
+        "us_portfolio_account_2": 272160,
+        "manual_cash": 0,
+        "total_net_worth": 2334258
+      }
     }
   ],
-  "history_count": 1708
+  "history_count": 1709
 }
