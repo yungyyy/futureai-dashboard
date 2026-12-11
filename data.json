@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "snapshot_id": "20261212_0400_hourly",
+  "snapshot_id": "20261212_0500_hourly",
   "date": "2026-12-12",
   "tag": "hourly",
-  "generated_at": "2026-12-12T04:00:59",
+  "generated_at": "2026-12-12T05:01:05",
   "base_currency": "TWD",
   "fx": {
     "usd_twd": 31.5,
@@ -21,8 +21,8 @@
     "capital_tw_market_value_twd": 253000,
     "capital_futures_equity_twd": 0,
     "capital_futures_available_twd": 0,
-    "kgi_futures_equity_twd": 310762,
-    "kgi_domestic_equity_twd": 310762,
+    "kgi_futures_equity_twd": 314912,
+    "kgi_domestic_equity_twd": 314912,
     "kgi_overseas_equity_twd": 0,
     "manual_cash_twd": 0,
     "us_portfolio_account_1_value_twd": 1512297,
@@ -34,28 +34,28 @@
     "us_portfolios_cost_twd": 1367091,
     "us_portfolios_unrealized_pnl_twd": 417366,
     "tw_stock_inventory_market_value_twd": 253000,
-    "liquid_tw_broker_equity_twd": 563762,
-    "total_net_worth_twd": 2348219,
+    "liquid_tw_broker_equity_twd": 567912,
+    "total_net_worth_twd": 2352369,
     "component_nav_twd": {
       "capital_tw_securities": 253000,
       "capital_futures": 0,
-      "kgi_futures_total": 310762,
-      "kgi_domestic_futures": 310762,
+      "kgi_futures_total": 314912,
+      "kgi_domestic_futures": 314912,
       "kgi_overseas_futures": 0,
       "us_portfolios_total": 1784457,
       "us_portfolio_account_1": 1512297,
       "us_portfolio_account_1_cash": 0,
       "us_portfolio_account_2": 272160,
       "manual_cash": 0,
-      "total_net_worth": 2348219
+      "total_net_worth": 2352369
     }
   },
   "delta_vs_previous": {
-    "total_net_worth_twd": 0,
+    "total_net_worth_twd": 4150,
     "capital_tw_equity_twd": 0,
     "capital_tw_market_value_twd": 0,
-    "kgi_futures_equity_twd": 0,
-    "kgi_domestic_equity_twd": 0,
+    "kgi_futures_equity_twd": 4150,
+    "kgi_domestic_equity_twd": 4150,
     "kgi_overseas_equity_twd": 0,
     "manual_cash_twd": 0,
     "us_portfolio_account_1_value_twd": 0,
@@ -70,10 +70,10 @@
       "id": "capital_tw_securities",
       "display_name": "群益證券資產",
       "currency": "TWD",
-      "as_of": "20261212 03:05:08",
+      "as_of": "20261212 04:00:59",
       "source": "User confirmed inventory override / official quote revaluation",
       "price_source": "TWSE/TPEx MIS + TPEx ESB OpenAPI official quote",
-      "price_source_time": "20261212 03:05:08",
+      "price_source_time": "20261212 04:00:59",
       "market_value_twd": 253000,
       "net_value_twd": 253000,
       "cost_twd": 452100,
@@ -122,7 +122,7 @@
       "available_twd": 0,
       "realized_today_twd": 0,
       "source": "Capital_API_GetFutureRightMoney",
-      "as_of": "2026-12-12T03:20:02",
+      "as_of": "2026-12-12T04:20:02",
       "warnings": [
         "群益期貨權益數尚未設定。請用 Telegram 指令 /capfut <金額> 更新，例：/capfut 500000。"
       ]
@@ -131,52 +131,19 @@
       "id": "kgi_futures",
       "display_name": "凱基期貨權益數",
       "currency": "TWD",
-      "as_of": "2026-12-12T04:00:15",
+      "as_of": "2026-12-12T05:00:14",
       "source": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\kgi_inventory_state.json",
       "status": "OK",
-      "domestic_equity_twd": 310762,
+      "domestic_equity_twd": 314912,
       "manual_overseas_equity_twd": 0,
-      "equity_twd": 310762,
-      "available_twd": 310762,
+      "equity_twd": 314912,
+      "available_twd": 314912,
       "unrealized_pnl_twd": 0,
-      "domestic_futures_lots": 2.0,
+      "domestic_futures_lots": 0,
       "strategy_futures_lots": 0,
       "overseas_futures_lots": 0,
       "positions": {
-        "domestic_futures": [
-          {
-            "symbol": "TXO38500L6",
-            "com_id": "TXO",
-            "product_id": "TXO",
-            "com_ym": "202612",
-            "cp": "C",
-            "bs": "B",
-            "qty": 1.0,
-            "quantity": 1.0,
-            "_signed_qty": 1.0,
-            "m_price": 185.0,
-            "trd_price": 132.0,
-            "deal_price": 341.0,
-            "prtlos": -7800.0,
-            "pnl": -7800.0
-          },
-          {
-            "symbol": "TXO39000L6",
-            "com_id": "TXO",
-            "product_id": "TXO",
-            "com_ym": "202612",
-            "cp": "C",
-            "bs": "S",
-            "qty": 1.0,
-            "quantity": 1.0,
-            "_signed_qty": 1.0,
-            "m_price": 85.0,
-            "trd_price": 77.0,
-            "deal_price": 205.0,
-            "prtlos": 6000.0,
-            "pnl": 6000.0
-          }
-        ],
+        "domestic_futures": [],
         "overseas_futures": []
       },
       "warnings": []
@@ -472,34 +439,13 @@
     }
   },
   "futures_strategy_summary": {
-    "as_of": "2026-12-12T04:01:00",
+    "as_of": "2026-12-12T05:01:05",
     "current_lots": 0,
     "current_side": "FLAT",
     "kgi_unrealized_pnl_twd": 0,
-    "excluded_non_strategy_lots": 2,
+    "excluded_non_strategy_lots": 0,
     "excluded_non_strategy_note": "已排除非策略期貨商品；換月後策略口數只統計 TMF/TM0/TMX 類微台商品。",
-    "non_strategy_positions": [
-      {
-        "name": "TXO",
-        "symbol": "TXO38500L6",
-        "contract": "TXO 12月 期貨",
-        "direction": "多",
-        "lots": 1,
-        "entry_price": 341.0,
-        "market_price": 185.0,
-        "unrealized_pnl_twd": -7800
-      },
-      {
-        "name": "TXO",
-        "symbol": "TXO39000L6",
-        "contract": "TXO 12月 期貨",
-        "direction": "多",
-        "lots": 1,
-        "entry_price": 205.0,
-        "market_price": 85.0,
-        "unrealized_pnl_twd": 6000
-      }
-    ],
+    "non_strategy_positions": [],
     "latest_daily_pnl": {
       "date": "2026-12-11",
       "pnl_twd": 0,
@@ -525,7 +471,7 @@
   },
   "expense_summary": {
     "status": "OK",
-    "updated_at": "2026-12-12T04:01:00",
+    "updated_at": "2026-12-12T05:01:05",
     "record_count": 122,
     "records_file": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\memory\\expense_tracker\\expense_records.jsonl",
     "errors": [],
@@ -64551,7 +64497,44 @@
         "manual_cash": 0,
         "total_net_worth": 2348219
       }
+    },
+    {
+      "snapshot_id": "20261212_0500_hourly",
+      "date": "2026-12-12",
+      "tag": "hourly",
+      "generated_at": "2026-12-12T05:01:05",
+      "total_net_worth_twd": 2352369,
+      "capital_tw_equity_twd": 253000,
+      "capital_tw_market_value_twd": 253000,
+      "capital_futures_equity_twd": 0,
+      "kgi_futures_equity_twd": 314912,
+      "kgi_domestic_equity_twd": 314912,
+      "kgi_overseas_equity_twd": 0,
+      "manual_cash_twd": 0,
+      "us_portfolio_account_1_value_twd": 1512297,
+      "us_portfolio_account_1_stock_value_twd": 1512297,
+      "us_portfolio_account_1_cash_twd": 0,
+      "us_portfolio_account_2_value_twd": 272160,
+      "us_portfolios_cash_twd": 0,
+      "us_portfolios_market_value_twd": 1784457,
+      "expense_today_twd": 0,
+      "expense_week_twd": 0,
+      "expense_month_twd": 0,
+      "expense_alltime_twd": 93296,
+      "component_nav_twd": {
+        "capital_tw_securities": 253000,
+        "capital_futures": 0,
+        "kgi_futures_total": 314912,
+        "kgi_domestic_futures": 314912,
+        "kgi_overseas_futures": 0,
+        "us_portfolios_total": 1784457,
+        "us_portfolio_account_1": 1512297,
+        "us_portfolio_account_1_cash": 0,
+        "us_portfolio_account_2": 272160,
+        "manual_cash": 0,
+        "total_net_worth": 2352369
+      }
     }
   ],
-  "history_count": 1757
+  "history_count": 1758
 }
