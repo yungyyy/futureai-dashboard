@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "snapshot_id": "20261230_0700_hourly",
+  "snapshot_id": "20261230_0800_hourly",
   "date": "2026-12-30",
   "tag": "hourly",
-  "generated_at": "2026-12-30T07:00:59",
+  "generated_at": "2026-12-30T08:00:16",
   "base_currency": "TWD",
   "fx": {
     "usd_twd": 31.5,
@@ -17,12 +17,12 @@
     "local_view_dir": "visual_reports/family_nav"
   },
   "totals": {
-    "capital_tw_equity_twd": 250800,
-    "capital_tw_market_value_twd": 250800,
+    "capital_tw_equity_twd": 375100,
+    "capital_tw_market_value_twd": 375100,
     "capital_futures_equity_twd": 0,
     "capital_futures_available_twd": 0,
-    "kgi_futures_equity_twd": 0,
-    "kgi_domestic_equity_twd": 0,
+    "kgi_futures_equity_twd": 357615,
+    "kgi_domestic_equity_twd": 357615,
     "kgi_overseas_equity_twd": 0,
     "manual_cash_twd": 0,
     "us_portfolio_account_1_value_twd": 1512297,
@@ -33,29 +33,29 @@
     "us_portfolios_cash_twd": 0,
     "us_portfolios_cost_twd": 1367091,
     "us_portfolios_unrealized_pnl_twd": 417366,
-    "tw_stock_inventory_market_value_twd": 250800,
-    "liquid_tw_broker_equity_twd": 250800,
-    "total_net_worth_twd": 2035257,
+    "tw_stock_inventory_market_value_twd": 375100,
+    "liquid_tw_broker_equity_twd": 732715,
+    "total_net_worth_twd": 2517172,
     "component_nav_twd": {
-      "capital_tw_securities": 250800,
+      "capital_tw_securities": 375100,
       "capital_futures": 0,
-      "kgi_futures_total": 0,
-      "kgi_domestic_futures": 0,
+      "kgi_futures_total": 357615,
+      "kgi_domestic_futures": 357615,
       "kgi_overseas_futures": 0,
       "us_portfolios_total": 1784457,
       "us_portfolio_account_1": 1512297,
       "us_portfolio_account_1_cash": 0,
       "us_portfolio_account_2": 272160,
       "manual_cash": 0,
-      "total_net_worth": 2035257
+      "total_net_worth": 2517172
     }
   },
   "delta_vs_previous": {
-    "total_net_worth_twd": -357615,
-    "capital_tw_equity_twd": 0,
-    "capital_tw_market_value_twd": 0,
-    "kgi_futures_equity_twd": -357615,
-    "kgi_domestic_equity_twd": -357615,
+    "total_net_worth_twd": 481915,
+    "capital_tw_equity_twd": 124300,
+    "capital_tw_market_value_twd": 124300,
+    "kgi_futures_equity_twd": 357615,
+    "kgi_domestic_equity_twd": 357615,
     "kgi_overseas_equity_twd": 0,
     "manual_cash_twd": 0,
     "us_portfolio_account_1_value_twd": 0,
@@ -70,15 +70,15 @@
       "id": "capital_tw_securities",
       "display_name": "群益證券資產",
       "currency": "TWD",
-      "as_of": "20261230 07:00:59",
-      "source": "User confirmed inventory override / official quote revaluation",
-      "price_source": "TWSE/TPEx MIS + TPEx ESB OpenAPI official quote",
-      "price_source_time": "20261230 07:00:59",
-      "market_value_twd": 250800,
-      "net_value_twd": 250800,
-      "cost_twd": 452100,
-      "unrealized_pnl_twd": -77000,
-      "return_pct": -17.0316301703163,
+      "as_of": "2026-06-22",
+      "source": "User confirmed inventory override",
+      "price_source": "TWSE/TPEx MIS unavailable",
+      "price_source_time": "2026-06-22",
+      "market_value_twd": 375100,
+      "net_value_twd": 375100,
+      "cost_twd": null,
+      "unrealized_pnl_twd": null,
+      "return_pct": null,
       "financing_twd": 0,
       "positions": [
         {
@@ -87,10 +87,10 @@
           "kind": "現股",
           "shares": 11000.0,
           "sellable_shares": null,
-          "price_twd": 22.8,
-          "market_value_twd": 250800,
-          "net_value_twd": 250800,
-          "unrealized_pnl_twd": -77000,
+          "price_twd": 34.1,
+          "market_value_twd": 375100,
+          "net_value_twd": 375100.0,
+          "unrealized_pnl_twd": -77000.0,
           "return_pct": -17.03,
           "financing_twd": 0.0,
           "paid_cost_twd": 452100,
@@ -98,20 +98,17 @@
           "breakeven_twd": null,
           "avg_cost_twd": 41.1,
           "maintenance_ratio_pct": null,
-          "valuation_mode": "official_quote_revalued_from_broker_baseline",
-          "price_source": "TPEx ESB OpenAPI official quote",
-          "price_as_of": "2026-12-29 16:30:05",
+          "valuation_mode": "broker_table_fallback_no_official_quote",
+          "price_source": "manual fallback price",
+          "price_as_of": "",
           "inventory_source": "UserConfirmedInventoryOverride",
-          "raw": "capital_assets_manual_latest.json",
-          "price_market": "ESB",
-          "quote_type": "latest_trade",
-          "best_bid_twd": 22.0,
-          "best_ask_twd": 22.8,
-          "baseline_price_twd": 22.8
+          "raw": "capital_assets_manual_latest.json"
         }
       ],
       "warnings": [
-        "台股證券以券商基準值為主；可取得官方 TWSE/TPEx 報價時會重估。"
+        "台股證券以券商基準值為主；可取得官方 TWSE/TPEx 報價時會重估。",
+        "缺少官方即時/收盤報價：7851；保留券商/備援價格。",
+        "TWSE/TPEx MIS 報價抓取失敗：<urlopen error [Errno 11001] getaddrinfo failed>"
       ]
     },
     "capital_futures": {
@@ -122,7 +119,7 @@
       "available_twd": 0,
       "realized_today_twd": 0,
       "source": "Capital_API_GetFutureRightMoney",
-      "as_of": "2026-12-30T04:20:01",
+      "as_of": "2026-12-30T07:20:01",
       "warnings": [
         "群益期貨權益數尚未設定。請用 Telegram 指令 /capfut <金額> 更新，例：/capfut 500000。"
       ]
@@ -131,24 +128,71 @@
       "id": "kgi_futures",
       "display_name": "凱基期貨權益數",
       "currency": "TWD",
-      "as_of": "2026-12-30T06:15:06",
+      "as_of": "2026-12-30T07:55:16",
       "source": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\kgi_inventory_state.json",
       "status": "OK",
-      "domestic_equity_twd": 0,
+      "domestic_equity_twd": 357615,
       "manual_overseas_equity_twd": 0,
-      "equity_twd": 0,
-      "available_twd": 0,
-      "unrealized_pnl_twd": 0,
-      "domestic_futures_lots": 0,
-      "strategy_futures_lots": 0,
+      "equity_twd": 357615,
+      "available_twd": 287515,
+      "unrealized_pnl_twd": 3350,
+      "domestic_futures_lots": 4.0,
+      "strategy_futures_lots": 2.0,
       "overseas_futures_lots": 0,
       "positions": {
-        "domestic_futures": [],
+        "domestic_futures": [
+          {
+            "symbol": "TMFA7",
+            "com_id": "TMF",
+            "product_id": "TMF",
+            "com_ym": "202701",
+            "cp": "",
+            "bs": "B",
+            "qty": 2.0,
+            "quantity": 2.0,
+            "_signed_qty": 2.0,
+            "m_price": 39079.0,
+            "trd_price": 39079.0,
+            "deal_price": 38911.5,
+            "prtlos": 3350.0,
+            "pnl": 3350.0
+          },
+          {
+            "symbol": "TX537200X6",
+            "com_id": "TX5",
+            "product_id": "TX5",
+            "com_ym": "202612",
+            "cp": "P",
+            "bs": "B",
+            "qty": 1.0,
+            "quantity": 1.0,
+            "_signed_qty": 1.0,
+            "m_price": 16.0,
+            "trd_price": 16.0,
+            "deal_price": 256.0,
+            "prtlos": -12000.0,
+            "pnl": -12000.0
+          },
+          {
+            "symbol": "TX537000X6",
+            "com_id": "TX5",
+            "product_id": "TX5",
+            "com_ym": "202612",
+            "cp": "P",
+            "bs": "S",
+            "qty": 1.0,
+            "quantity": 1.0,
+            "_signed_qty": 1.0,
+            "m_price": 11.0,
+            "trd_price": 11.0,
+            "deal_price": 157.0,
+            "prtlos": 7300.0,
+            "pnl": 7300.0
+          }
+        ],
         "overseas_futures": []
       },
-      "warnings": [
-        "KGI margin data missing; run KGIInventoryRefresh."
-      ]
+      "warnings": []
     },
     "manual_cash": {
       "id": "manual_cash",
@@ -441,17 +485,38 @@
     }
   },
   "futures_strategy_summary": {
-    "as_of": "2026-12-30T07:00:59",
-    "current_lots": 0,
-    "current_side": "FLAT",
-    "kgi_unrealized_pnl_twd": 0,
-    "excluded_non_strategy_lots": 0,
+    "as_of": "2026-12-30T08:00:17",
+    "current_lots": 2,
+    "current_side": "LONG",
+    "kgi_unrealized_pnl_twd": 3350,
+    "excluded_non_strategy_lots": 2,
     "excluded_non_strategy_note": "已排除非策略期貨商品；換月後策略口數只統計 TMF/TM0/TMX 類微台商品。",
-    "non_strategy_positions": [],
+    "non_strategy_positions": [
+      {
+        "name": "TX5",
+        "symbol": "TX537200X6",
+        "contract": "TX5 12月 期貨",
+        "direction": "多",
+        "lots": 1,
+        "entry_price": 256.0,
+        "market_price": 16.0,
+        "unrealized_pnl_twd": -12000
+      },
+      {
+        "name": "TX5",
+        "symbol": "TX537000X6",
+        "contract": "TX5 12月 期貨",
+        "direction": "多",
+        "lots": 1,
+        "entry_price": 157.0,
+        "market_price": 11.0,
+        "unrealized_pnl_twd": 7300
+      }
+    ],
     "latest_daily_pnl": {
       "date": "2026-12-30",
-      "pnl_twd": 0,
-      "kgi_float_pnl": 0,
+      "pnl_twd": -860,
+      "kgi_float_pnl": -860,
       "source": "tradingomega/state/daily_pnl_history.json"
     },
     "activity_date": "2026-12-30",
@@ -467,13 +532,20 @@
         "status": "已記錄"
       }
     ],
-    "open_positions": [],
+    "open_positions": [
+      {
+        "strategy": "期貨策略持倉",
+        "direction": "多單",
+        "lots": 2,
+        "unrealized_pnl": "已併入 KGI 策略未實現損益 +3,350 元"
+      }
+    ],
     "broker_fill_count": 5,
     "privacy_note": "公開頁只顯示策略別名；原始策略名稱只保存在本機 memory/account_asset_snapshots/futures_strategy_alias_private.json"
   },
   "expense_summary": {
     "status": "OK",
-    "updated_at": "2026-12-30T07:00:59",
+    "updated_at": "2026-12-30T08:00:17",
     "record_count": 122,
     "records_file": "D:\\users\\HP600G5\\Desktop\\futureai\\futureai_bot_v2\\memory\\expense_tracker\\expense_records.jsonl",
     "errors": [],
@@ -571,8 +643,9 @@
   },
   "warnings": [
     "台股證券以券商基準值為主；可取得官方 TWSE/TPEx 報價時會重估。",
+    "缺少官方即時/收盤報價：7851；保留券商/備援價格。",
+    "TWSE/TPEx MIS 報價抓取失敗：<urlopen error [Errno 11001] getaddrinfo failed>",
     "群益期貨權益數尚未設定。請用 Telegram 指令 /capfut <金額> 更新，例：/capfut 500000。",
-    "KGI margin data missing; run KGIInventoryRefresh.",
     "US Portfolio A 價格資料過舊：2026-06-17（196 天前）。",
     "Portfolio B has missing ticker prices; using account-level broker total where needed.",
     "US Portfolio B 價格資料過舊：2026-06-22（191 天前）。"
@@ -74194,7 +74267,44 @@
         "manual_cash": 0,
         "total_net_worth": 2035257
       }
+    },
+    {
+      "snapshot_id": "20261230_0800_hourly",
+      "date": "2026-12-30",
+      "tag": "hourly",
+      "generated_at": "2026-12-30T08:00:16",
+      "total_net_worth_twd": 2517172,
+      "capital_tw_equity_twd": 375100,
+      "capital_tw_market_value_twd": 375100,
+      "capital_futures_equity_twd": 0,
+      "kgi_futures_equity_twd": 357615,
+      "kgi_domestic_equity_twd": 357615,
+      "kgi_overseas_equity_twd": 0,
+      "manual_cash_twd": 0,
+      "us_portfolio_account_1_value_twd": 1512297,
+      "us_portfolio_account_1_stock_value_twd": 1512297,
+      "us_portfolio_account_1_cash_twd": 0,
+      "us_portfolio_account_2_value_twd": 272160,
+      "us_portfolios_cash_twd": 0,
+      "us_portfolios_market_value_twd": 1784457,
+      "expense_today_twd": 0,
+      "expense_week_twd": 0,
+      "expense_month_twd": 0,
+      "expense_alltime_twd": 93296,
+      "component_nav_twd": {
+        "capital_tw_securities": 375100,
+        "capital_futures": 0,
+        "kgi_futures_total": 357615,
+        "kgi_domestic_futures": 357615,
+        "kgi_overseas_futures": 0,
+        "us_portfolios_total": 1784457,
+        "us_portfolio_account_1": 1512297,
+        "us_portfolio_account_1_cash": 0,
+        "us_portfolio_account_2": 272160,
+        "manual_cash": 0,
+        "total_net_worth": 2517172
+      }
     }
   ],
-  "history_count": 2019
+  "history_count": 2020
 }
